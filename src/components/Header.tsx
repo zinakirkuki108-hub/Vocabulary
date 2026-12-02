@@ -23,7 +23,7 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
         <div>
           <div className="flex items-center gap-2">
-            <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-stone-900 dark:text-stone-100 font-['Tajawal',sans-serif]">
+            <h1 dir="ltr" className="text-2xl sm:text-3xl font-black tracking-tight text-stone-900 dark:text-stone-100 font-['Tajawal',sans-serif]">
               Vocabulary مفردات
             </h1>
             <span className="px-2 py-0.5 text-xs font-semibold rounded-md bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
