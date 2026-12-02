@@ -276,7 +276,7 @@ export default function App() {
 
       {/* Minimal Footer */}
       <footer className="w-full border-t border-stone-200/80 dark:border-stone-800/80 py-4 text-center text-xs text-stone-400 dark:text-stone-500">
-        مفرداتي &copy; {new Date().getFullYear()} - تطبيق لتعليم معاني الكلمات والنطق الصوتي الفوري
+        Vocabulary مفردات &copy; {new Date().getFullYear()} - تطبيق لتعليم معاني الكلمات والنطق الصوتي الفوري
       </footer>
     </div>
   );

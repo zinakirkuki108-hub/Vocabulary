@@ -19,12 +19,12 @@ export const Header: React.FC<HeaderProps> = ({
       {/* Brand */}
       <div className="flex items-center gap-3">
         <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-400 flex items-center justify-center text-white shadow-lg shadow-emerald-500/20">
-          <span className="text-2xl font-black">مـ</span>
+          <span className="text-2xl font-black">V</span>
         </div>
         <div>
           <div className="flex items-center gap-2">
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-stone-900 dark:text-stone-100 font-['Tajawal',sans-serif]">
-              مُفْرَدَاتِي
+              Vocabulary مفردات
             </h1>
             <span className="px-2 py-0.5 text-xs font-semibold rounded-md bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
               سريع
